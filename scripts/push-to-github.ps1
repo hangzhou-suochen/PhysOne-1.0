@@ -1,5 +1,5 @@
 <#
-  PhysOne -> https://github.com/hangzhou-suochen/PhysOne.git
+  PhysOne -> https://github.com/hangzhou-suochen/PhysOne-1.0.git
 
   用法（在本机、项目根目录下）：
     powershell -ExecutionPolicy Bypass -File .\scripts\push-to-github.ps1
@@ -10,7 +10,7 @@
 #>
 [CmdletBinding()]
 param(
-    [string]$RemoteUrl = "https://github.com/hangzhou-suochen/PhysOne.git",
+    [string]$RemoteUrl = "https://github.com/hangzhou-suochen/PhysOne-1.0.git",
     [string]$Branch    = "main",
     [switch]$Force
 )
@@ -207,7 +207,7 @@ if ($code -ne 0) {
 }
 
 if ($code -eq 0) {
-    Write-Host "`n[OK] 已推送到 https://github.com/hangzhou-suochen/PhysOne (branch: $Branch)" -ForegroundColor Green
+    Write-Host "`n[OK] 已推送到 https://github.com/hangzhou-suochen/PhysOne-1.0 (branch: $Branch)" -ForegroundColor Green
     git log --oneline -n 5 | Out-Host
 } else {
     Write-Host "`n[FAIL] 推送未完成，退出码 $code" -ForegroundColor Red
