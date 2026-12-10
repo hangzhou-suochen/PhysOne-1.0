@@ -1,0 +1,97 @@
+# ==== PhysOne baseline ====
+
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+secrets.json
+
+# ---- Node ----
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+coverage/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---- C/C++ / CMake ----
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.pdb
+*.ilk
+
+# ---- Java / Gradle ----
+*.class
+.gradle/
+build/
+
+# ---- Rust ----
+target/
+
+# ---- Flutter / Dart ----
+.dart_tool/
+.flutter-plugins
+.packages
+*.iml
+
+# ---- Unity / Unreal ----
+Library/
+Temp/
+Obj/
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# ---- Heavy artifacts / model weights (use Git LFS if needed) ----
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.safetensors
+*.bag
+*.pcd
+*.ply
+*.vtu
+*.vtk
+*.raw
+*.zip
+*.7z
+*.tar.gz
+*.mp4
+*.mov
